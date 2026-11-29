@@ -1,20 +1,20 @@
 {
-  "target_period": "2026333",
-  "timestamp": "2026-11-28 21:13:29",
+  "target_period": "2026334",
+  "timestamp": "2026-11-29 21:26:39",
   "recommended_normal": [
+    10,
+    27,
     30,
     32,
-    36,
-    40,
-    44,
+    34,
     46
   ],
   "recommended_special": [
-    34,
     44,
+    34,
+    32,
+    10,
     30,
-    40,
-    46,
-    36
+    27
   ]
 }
